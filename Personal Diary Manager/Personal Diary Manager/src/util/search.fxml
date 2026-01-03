@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.diary.controllers.SearchController"
+      spacing="10"
+      style="-fx-padding: 15;">
+
+    <!-- Search input -->
+    <TextField fx:id="searchField" promptText="Search diary entries..."/>
+
+    <!-- Search results list -->
+    <ListView fx:id="results" prefHeight="400"/>
+
+</VBox>

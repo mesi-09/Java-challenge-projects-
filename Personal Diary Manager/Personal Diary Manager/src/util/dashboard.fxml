@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.diary.controllers.DashboardController">
+
+    <left>
+        <VBox spacing="10" style="-fx-background-color:#2b2b2b; -fx-padding:15;">
+            <Button text="Write Entry" fx:id="btnWrite"/>
+            <Button text="Browse Entries" fx:id="btnBrowse"/>
+            <Button text="Search" fx:id="btnSearch"/>
+            <Button text="Toggle Theme" fx:id="btnTheme"/>
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane fx:id="contentPane"/>
+    </center>
+
+</BorderPane>
